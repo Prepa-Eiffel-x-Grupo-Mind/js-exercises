@@ -1,0 +1,24 @@
+
+@keyframes rainbow {
+    from {
+        background: rgba(255, 0, 0, 0.05);
+    }
+    30% {
+        background: rgba(0, 255, 0, 0.05);
+    }
+    60% {
+        background: rgba(0, 0, 255, 0.05);
+    }
+    to {
+        background: rgba(255, 0, 0, 0.05);
+    }
+}
+
+body {
+    background: rgba(255, 0, 0, 0.03);
+    transition: .3s;
+    animation-name: rainbow;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    padding: 1em;
+}

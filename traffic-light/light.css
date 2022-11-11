@@ -1,0 +1,22 @@
+.light {
+    width: 3em;
+    height: 3em;
+    border-radius: 3em;
+    background-color: gray;
+    transition: .2s;
+}
+
+.light.go {
+    background-color: green;
+    box-shadow: 0 0 20px green;
+}
+
+.light.warn {
+    background-color: yellow;
+    box-shadow: 0 0 20px yellow;
+}
+
+.light.stop {
+    background-color: red;
+    box-shadow: 0 0 20px red;
+}

@@ -3,5 +3,5 @@ function start() {
 }
 
 function changeColor() {
-    document.body.style.background ="red";
+    document.body.styl.backgrond ="red";
 }

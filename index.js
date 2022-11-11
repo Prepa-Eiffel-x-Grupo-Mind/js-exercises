@@ -1,19 +1,21 @@
 function start() {
-    const exercises = [
-        'change color of body',
-        'make the input always update the h1',
-        'complete the calculator',
-        'make the background always be a random color',
-        'create a list of contacts',
-        'make a todo list',
-        'display data provided from an API',
-        'display a picture from an API',
-    ];
-    const listDocument = document.querySelector('body > #exercises');
-    exercises.forEach((exercise, index) => {
+    const exercises = {
+        'background-color': 'change color of body',
+        'traffic-light': 'make an automatic traffic light',
+        'random-background-color': 'background always be a random color',
+        'update-dom': 'make the input always update the h1',
+        'calculator': 'complete the calculator',
+        'contacts': 'create a list of your contacts',
+        'todo-list': 'make a todo list',
+        'data-api': 'display data provided from an API',
+        'image-api': 'display a picture from an API',
+    };
+    const listDocument = document.querySelector('#exercises');
+    Object.keys(exercises).forEach((exerciseId) => {
+        const exercise = exercises[exerciseId];
         const li = document.createElement('li');
         const a = document.createElement('a');
-        a.href = `exercise-${index+1}`;
+        a.href = exerciseId;
         a.innerHTML = exercise;
         li.appendChild(a);
         listDocument.append(li);

@@ -7,19 +7,21 @@ function start() {
 function startAutomaticLight() {
     // gets the light from html document
     const light = document.querySelector('.light')
-    const [,secondClass] = light.classList
+    const [, secondClass] = light.classList
     let lightState = secondClass;
     if (!lightState) {
-        lightState = 'warn';
-    }
-    if (lightState == 'stop') {
         lightState = 'go';
     }
-    if (lightState == 'warn') {
+    else if (lightState == 'go') {
+        lightState = 'warn';
+    }
+    else if (lightState == 'warn') {
         lightState = 'stop';
     }
-    if (lightState == 'go') {
+    else if (lightState == 'stop') {
         lightState = 'go'
     }
+    console.log(lightState)
+
     light.className = 'light ' + lightState;
 }

@@ -2,8 +2,8 @@
     width: 3em;
     height: 3em;
     border-radius: 3em;
-    background-color: gray;
-    transition: .2s;
+    background-color: grey;
+    transition: .1s;
 }
 
 .light.go {
